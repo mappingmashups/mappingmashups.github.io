@@ -54,15 +54,23 @@
     li a {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
       gap: 1rem;
-      padding: 1rem 0;
+      min-height: 5.5rem;
+      padding: 1rem 0.75rem;
       color: inherit;
       text-decoration: none;
+      background-color: var(--rule);
+      background-size: cover;
+      background-position: center;
     }
     li a:hover .name, li a:focus-visible .name { color: var(--accent); }
-    .name { font-weight: 600; font-size: 1.15rem; }
-    .arrow { color: var(--muted); }
+    .name, .arrow { background: var(--bg); padding: 0.2rem 0.55rem; }
+    .name {
+      font-weight: 600; font-size: 1.15rem; line-height: 1.45;
+      -webkit-box-decoration-break: clone; box-decoration-break: clone;
+    }
+    .arrow { color: var(--muted); flex: none; }
     a { color: var(--accent); }
     footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
   </style>
@@ -76,67 +84,67 @@
       <h2>#30DayMapChallenge 2026</h2>
       <ul>
         <li>
-          <a href="https://mappingmashups.github.io/time-zone-inversions/">
+          <a style="background-image: url(strips/day-01.jpg)" href="https://mappingmashups.github.io/time-zone-inversions/">
             <span class="name">Day 1: Time Zone Inversions</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         </li>
         <li>
-          <a href="https://mappingmashups.github.io/contourvolution/">
+          <a style="background-image: url(strips/day-02.jpg)" href="https://mappingmashups.github.io/contourvolution/">
             <span class="name">Day 2: Interrupted Contours</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         </li>
         <li>
-          <a href="https://mappingmashups.github.io/voronoi-highways/">
+          <a style="background-image: url(strips/day-03.jpg)" href="https://mappingmashups.github.io/voronoi-highways/">
             <span class="name">Day 3: Voronoi Highways</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         </li>
         <li>
-          <a href="https://mappingmashups.github.io/hsr-density-maps/">
+          <a style="background-image: url(strips/day-09.jpg)" href="https://mappingmashups.github.io/hsr-density-maps/">
             <span class="name">Day 9: Where would High Speed Rail work in North America?</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         </li>
         <li>
-          <a href="https://stamen.github.io/prompted-population-maps/">
+          <a style="background-image: url(strips/day-10.jpg)" href="https://stamen.github.io/prompted-population-maps/">
             <span class="name">Day 10: Prompted Population Maps</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         </li>
         <li>
-          <a href="https://stamen.github.io/bay-model/">
+          <a style="background-image: url(strips/day-14.jpg)" href="https://stamen.github.io/bay-model/">
             <span class="name">Day 14: The Bay Model</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         </li>
         <li>
-          <a href="https://la.stamen.com/">
+          <a style="background-image: url(strips/day-17.jpg)" href="https://la.stamen.com/">
             <span class="name">Day 17: la.stamen.com reboot</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         </li>
         <li>
-          <a href="https://stamen.github.io/null-island-visitors/">
+          <a style="background-image: url(strips/day-18.jpg)" href="https://stamen.github.io/null-island-visitors/">
             <span class="name">Day 18: Null Island Visitors</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         </li>
         <li>
-          <a href="https://popvssoda.com/">
+          <a style="background-image: url(strips/day-23.jpg)" href="https://popvssoda.com/">
             <span class="name">Day 23: Pop vs Soda visualizations</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         </li>
         <li>
-          <a href="https://transitstarmaps.com/">
+          <a style="background-image: url(strips/day-24.jpg)" href="https://transitstarmaps.com/">
             <span class="name">Day 24: Transit Star Maps updates</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
         </li>
         <li>
-          <a href="https://mappingmashups.github.io/islands-of-the-salish-sea/">
+          <a style="background-image: url(strips/day-26.jpg)" href="https://mappingmashups.github.io/islands-of-the-salish-sea/">
             <span class="name">Day 26: Islands of the Salish Sea</span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
